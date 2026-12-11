@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-poster: "Oswald", Impact, "Arial Narrow", sans-serif;
+
+  --color-paper: #f7f0e1;
+  --color-paper-card: #fff9eb;
+  --color-ink: #1c1917;
+  --color-brass: #c8921a;
+  --color-brass-dark: #8c5f08;
+  --color-obsidian: #0f172a;
+  --color-era-1933: #b45309;
+  --color-era-2027: #10b981;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #f7f0e1;
+    color: #1c1917;
+  }
+
+  body {
+    background-color: #f7f0e1;
+    color: #1c1917;
+    overflow-x: hidden;
+  }
+}
+
+/* Warm vintage stage parchment with subtle Art Deco spotlight & ledger lines */
+.stage-bg {
+  background-color: #f7f0e1;
+  background-image:
+    radial-gradient(ellipse 78% 42% at 50% -6%, rgba(200, 146, 26, 0.2), transparent 70%),
+    radial-gradient(ellipse 55% 35% at 50% 100%, rgba(180, 83, 9, 0.08), transparent 72%),
+    linear-gradient(rgba(120, 86, 36, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 86, 36, 0.045) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+/* Art Deco Marquee Header */
+.marquee-frame {
+  background: linear-gradient(180deg, #251c12 0%, #1a130c 100%);
+  box-shadow:
+    0 12px 30px -12px rgba(28, 20, 10, 0.45),
+    inset 0 1px 0 rgba(245, 208, 122, 0.35),
+    inset 0 0 0 1px rgba(200, 146, 26, 0.45);
+}
+
+/* 3D Card Flip Architecture (shared grid cell prevents clipping & layout shift) */
+.flip-scene {
+  perspective: 1400px;
+}
+
+.flip-card {
+  position: relative;
+  display: grid;
+  align-items: start;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.flip-card.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-face-front {
+  transform: rotateY(0deg);
+}
+
+.flip-face-back {
+  transform: rotateY(180deg);
+}
+
+/* 1933 Vintage Price Tag — Cream card stock, antique brass double border, punch notch */
+.vintage-tag {
+  position: relative;
+  background: linear-gradient(180deg, #fffcf3 0%, #fff6e0 100%);
+  border: 2px solid #c8921a;
+  box-shadow:
+    inset 0 0 0 4px #fff9eb,
+    inset 0 0 0 5.5px rgba(200, 146, 26, 0.55),
+    0 6px 16px -8px rgba(120, 74, 12, 0.32);
+}
+
+.vintage-tag-hole {
+  width: 14px;
+  height: 14px;
+  border-radius: 9999px;
+  background-color: #f7f0e1;
+  border: 2px solid #c8921a;
+  box-shadow: inset 0 1px 2px rgba(68, 42, 8, 0.35);
+}
+
+/* 2027 Digital Price Tag — Crisp obsidian slate with emerald/cyan telemetry accents */
+.digital-tag {
+  position: relative;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(16, 185, 129, 0.14), transparent 52%),
+    radial-gradient(circle at 0% 100%, rgba(56, 189, 248, 0.12), transparent 50%),
+    linear-gradient(180deg, #0f172a 0%, #0b1222 100%);
+  border: 2px solid #1e293b;
+  box-shadow:
+    inset 0 1px 0 rgba(56, 189, 248, 0.25),
+    inset 0 0 0 1px rgba(16, 185, 129, 0.2),
+    0 8px 20px -10px rgba(15, 23, 42, 0.55);
+}
+
+/* Brass VS Medallion */
+.brass-medallion {
+  background: radial-gradient(circle at 32% 28%, #f8dc8c 0%, #d49b24 55%, #9a6809 100%);
+  box-shadow:
+    0 4px 10px -2px rgba(92, 58, 6, 0.45),
+    inset 0 1px 1px rgba(255, 251, 235, 0.8),
+    inset 0 -2px 3px rgba(84, 52, 4, 0.45);
+}
+
+/* Vintage ticket perforation line */
+.ticket-divider {
+  position: relative;
+  border-top: 1.5px dashed rgba(180, 126, 24, 0.35);
+}
+
+/* Smooth entrance animations */
+@keyframes cardEnter {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.988);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-card-enter {
+  animation: cardEnter 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-modal-enter {
+  animation: modalEnter 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .flip-card {
+    transition: none;
+  }
+
+  .animate-card-enter,
+  .animate-modal-enter {
+    animation: none;
+  }
+
+  .bar-fill-transition {
+    transition: none !important;
+  }
+}

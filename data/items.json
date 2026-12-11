@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "item": "Monthly Apartment Rent (Average U.S.)",
+    "category": "Housing",
+    "price_1933": 22.00,
+    "price_2027": 1750.00,
+    "winner": "2027",
+    "note": "Housing took roughly 19.6% of an average paycheck in 1933 versus nearly 31.8% today."
+  },
+  {
+    "id": 2,
+    "item": "Evening Movie Ticket (1 Adult)",
+    "category": "Entertainment",
+    "price_1933": 0.25,
+    "price_2027": 17.00,
+    "winner": "2027",
+    "note": "Going to the theater during the Depression was an affordable escape at just 0.019% of annual pay."
+  },
+  {
+    "id": 3,
+    "item": "Ground Coffee (1 lb Bag)",
+    "category": "Groceries",
+    "price_1933": 0.17,
+    "price_2027": 9.50,
+    "winner": "2027",
+    "note": "Global supply shocks and specialty roasting pushed modern coffee prices past the ~49x wage ratio."
+  },
+  {
+    "id": 4,
+    "item": "Corn Flakes / Breakfast Cereal (Box)",
+    "category": "Groceries",
+    "price_1933": 0.07,
+    "price_2027": 4.50,
+    "winner": "2027",
+    "note": "Packaged brand-name cereal has risen roughly 64x since 1933, outpacing average wage growth."
+  },
+  {
+    "id": 5,
+    "item": "Laundry Detergent / Box Soap",
+    "category": "Household",
+    "price_1933": 0.15,
+    "price_2027": 11.00,
+    "winner": "2027",
+    "note": "Basic soap flakes in 1933 cost less relative to wages than modern concentrated pods and detergents."
+  },
+  {
+    "id": 6,
+    "item": "Casual Restaurant Lunch Plate",
+    "category": "Dining",
+    "price_1933": 0.40,
+    "price_2027": 21.00,
+    "winner": "2027",
+    "note": "Restaurant labor and commercial lease costs make dining out noticeably pricier relative to pay in 2027."
+  },
+  {
+    "id": 7,
+    "item": "Basic Men's Haircut",
+    "category": "Services",
+    "price_1933": 0.50,
+    "price_2027": 34.00,
+    "winner": "2027",
+    "note": "Personal services cannot be automated in a factory, causing haircuts to rise faster than average income."
+  },
+  {
+    "id": 8,
+    "item": "Doctor Office Visit (Out-of-Pocket)",
+    "category": "Healthcare",
+    "price_1933": 2.50,
+    "price_2027": 165.00,
+    "winner": "2027",
+    "note": "A standard house call or clinic visit in 1933 took a smaller bite out of an annual salary than a cash visit today."
+  },
+  {
+    "id": 9,
+    "item": "Dental Cleaning & Checkup",
+    "category": "Healthcare",
+    "price_1933": 3.00,
+    "price_2027": 180.00,
+    "winner": "2027",
+    "note": "Routine dental care has climbed roughly 60x since 1933, outstripping the ~49x wage increase."
+  },
+  {
+    "id": 10,
+    "item": "Child's Cotton T-Shirt / Top",
+    "category": "Apparel",
+    "price_1933": 0.35,
+    "price_2027": 19.00,
+    "winner": "2027",
+    "note": "Everyday kids' basics cost slightly more relative to income today than simple Depression-era catalog shirts."
+  },
+  {
+    "id": 11,
+    "item": "Bottled Soda / Ginger Ale (Multi-Pack)",
+    "category": "Groceries",
+    "price_1933": 0.12,
+    "price_2027": 6.50,
+    "winner": "2027",
+    "note": "Beverage packaging and retail markups put modern multi-packs slightly ahead of 1933 income share."
+  },
+  {
+    "id": 12,
+    "item": "Daily Newspaper (Single Copy)",
+    "category": "Media",
+    "price_1933": 0.03,
+    "price_2027": 2.50,
+    "winner": "2027",
+    "note": "Print newsstand copies rose over 80x as print circulation shrank and distribution costs climbed."
+  },
+  {
+    "id": 13,
+    "item": "1 Year of College Tuition (Public 4-Year)",
+    "category": "Education",
+    "price_1933": 75.00,
+    "price_2027": 11500.00,
+    "winner": "2027",
+    "note": "Higher education is one of the sharpest jumps in U.S. history—taking ~17.4% of average pay in 2027 vs. ~5.6% in 1933."
+  },
+  {
+    "id": 14,
+    "item": "Bacon (1 lb Sliced)",
+    "category": "Groceries",
+    "price_1933": 0.13,
+    "price_2027": 6.80,
+    "winner": "2027",
+    "note": "Depression-era farm deflation pushed pork prices to historic lows in 1933 compared to modern grocery shelves."
+  },
+  {
+    "id": 15,
+    "item": "Chocolate Candy Bar (Standard Size)",
+    "category": "Groceries",
+    "price_1933": 0.03,
+    "price_2027": 1.65,
+    "winner": "2027",
+    "note": "Nickel and three-cent candy bars took a smaller slice of weekly pay in 1933 than checkout-lane bars today."
+  },
+  {
+    "id": 16,
+    "item": "Whole Milk (1 Gallon)",
+    "category": "Groceries",
+    "price_1933": 0.42,
+    "price_2027": 4.15,
+    "winner": "1933",
+    "note": "Modern dairy scale and refrigerated logistics made milk roughly 5x cheaper relative to income today."
+  },
+  {
+    "id": 17,
+    "item": "Eggs (1 Dozen)",
+    "category": "Groceries",
+    "price_1933": 0.25,
+    "price_2027": 3.25,
+    "winner": "1933",
+    "note": "Even after recent egg price spikes, a dozen eggs took nearly 4x more of a worker's paycheck in 1933."
+  },
+  {
+    "id": 18,
+    "item": "Butter (1 lb)",
+    "category": "Groceries",
+    "price_1933": 0.28,
+    "price_2027": 4.10,
+    "winner": "1933",
+    "note": "Dairy staples required far more minutes of labor in the 1930s than they do in 2027."
+  },
+  {
+    "id": 19,
+    "item": "White Bread (1 lb Loaf)",
+    "category": "Groceries",
+    "price_1933": 0.07,
+    "price_2027": 1.95,
+    "winner": "1933",
+    "note": "Bread rose about 28x while average wages rose nearly 49x, making a loaf much lighter on today's paycheck."
+  },
+  {
+    "id": 20,
+    "item": "Standard Kitchen Refrigerator",
+    "category": "Appliances",
+    "price_1933": 96.00,
+    "price_2027": 1450.00,
+    "winner": "1933",
+    "note": "In 1933, an electric fridge was a major luxury costing more than 7% of an entire year's income."
+  },
+  {
+    "id": 21,
+    "item": "Gas Kitchen Stove / Range",
+    "category": "Appliances",
+    "price_1933": 68.25,
+    "price_2027": 1050.00,
+    "winner": "1933",
+    "note": "Mass manufacturing cut the real wage cost of major kitchen appliances by more than two-thirds."
+  },
+  {
+    "id": 22,
+    "item": "Tabletop Radio / Home Audio",
+    "category": "Electronics",
+    "price_1933": 69.50,
+    "price_2027": 60.00,
+    "winner": "1933",
+    "note": "A 1933 tabletop radio cost over two weeks of wages—while a modern smart speaker costs less in raw dollars."
+  },
+  {
+    "id": 23,
+    "item": "Bath Towels (Set of 6)",
+    "category": "Household",
+    "price_1933": 1.00,
+    "price_2027": 48.00,
+    "winner": "1933",
+    "note": "A photo-finish tiebreaker: at 48.0x vs. the 48.9x wage ratio, 1933 edges out 2027 by a hair."
+  },
+  {
+    "id": 24,
+    "item": "First-Class Postage Stamp",
+    "category": "Services",
+    "price_1933": 0.03,
+    "price_2027": 0.85,
+    "winner": "1933",
+    "note": "A 3-cent stamp in 1933 took a bigger share of a worker's hourly wage than an 85-cent stamp in 2027."
+  },
+  {
+    "id": 25,
+    "item": "Men's Leather Dress / Work Shoes",
+    "category": "Apparel",
+    "price_1933": 3.50,
+    "price_2027": 95.00,
+    "winner": "1933",
+    "note": "Footwear manufacturing globalization dropped the relative income burden of leather shoes by over 40%."
+  },
+  {
+    "id": 26,
+    "item": "Interior House Paint (1 Gallon)",
+    "category": "Home Improvement",
+    "price_1933": 2.75,
+    "price_2027": 45.00,
+    "winner": "1933",
+    "note": "Paint rose roughly 16x since 1933, making DIY home upkeep much cheaper relative to modern salaries."
+  },
+  {
+    "id": 27,
+    "item": "Regular Gasoline (1 Gallon)",
+    "category": "Transportation",
+    "price_1933": 0.18,
+    "price_2027": 3.30,
+    "winner": "1933",
+    "note": "At ~18x its 1933 pump price, fuel takes less than half the share of an average paycheck today."
+  },
+  {
+    "id": 28,
+    "item": "New Standard Sedan (Entry-Level Car)",
+    "category": "Transportation",
+    "price_1933": 540.00,
+    "price_2027": 24500.00,
+    "winner": "1933",
+    "note": "Even with modern safety tech and airbags, a base sedan represents ~37% of annual income vs. ~40% in 1933."
+  },
+  {
+    "id": 29,
+    "item": "Standard Sewing Machine",
+    "category": "Appliances",
+    "price_1933": 23.95,
+    "price_2027": 250.00,
+    "winner": "1933",
+    "note": "Home sewing was a household necessity in 1933, and the machine cost nearly a full week's wages."
+  },
+  {
+    "id": 30,
+    "item": "White Granulated Sugar (5 lb Bag)",
+    "category": "Groceries",
+    "price_1933": 0.25,
+    "price_2027": 4.25,
+    "winner": "1933",
+    "note": "Sugar refining scale kept the 5-lb bag at a 17x multiplier—far below the ~49x growth in average pay."
+  }
+]
