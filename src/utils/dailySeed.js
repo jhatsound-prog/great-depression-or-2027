@@ -195,5 +195,6 @@ export function buildShareText({ dateKey = getTodayKey(), results = [] }) {
   return [
     `🛒 Great Depression or 2027 — ${score}/${total} ${tiles}`,
     `Daily Challenge #${dayNum} (${dateKey}) • 1933 ($1,350/yr) vs. 2027 ($66,000/yr)`,
+    `https://great-depression-or-2027.vercel.app`,
   ].join('\n');
 }
