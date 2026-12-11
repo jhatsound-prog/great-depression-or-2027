@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import items from '../data/items.json';
 import DailyProgressBar from './components/DailyProgressBar.jsx';
 import DailySummary from './components/DailySummary.jsx';
@@ -429,6 +430,7 @@ export default function App() {
       </footer>
 
       <MathModal isOpen={mathModalOpen} onClose={handleCloseMath} />
+      <Analytics mode={import.meta.env.PROD ? 'production' : 'development'} />
     </div>
   );
 }
